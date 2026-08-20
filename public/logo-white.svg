@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&amp;family=Montserrat:wght@500;600&amp;display=swap');
+      .brand-title-white {
+        font-family: 'Cinzel', Georgia, serif;
+        font-weight: 800;
+        fill: #FFFFFF;
+        letter-spacing: 0.12em;
+      }
+      .brand-tagline-white {
+        font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        fill: #D3DEE9;
+        letter-spacing: 0.22em;
+      }
+    </style>
+  </defs>
+
+  <!-- 3D Geometric Isometric Monogram (Emblem in White/Silver Glass) -->
+  <g transform="translate(50, 20)">
+    <!-- Top-Left & Upper Front Face -->
+    <polygon points="250,55 350,113 350,158 310,135 310,115 250,80 190,115 190,165 250,200 310,165 310,200 250,235 150,177 150,113" fill="#204A7D" />
+
+    <!-- Bottom-Right & Lower Front Face -->
+    <polygon points="250,345 150,287 150,242 190,265 190,285 250,320 310,285 310,235 250,200 190,235 190,200 250,165 350,223 350,287" fill="#204A7D" />
+
+    <!-- Top & Outer Metallic Grey Bevel Facets -->
+    <polygon points="350,113 350,158 335,167 335,122" fill="#8EA3B8" />
+    <polygon points="250,55 250,75 150,133 150,113" fill="#BAC8D6" />
+    <polygon points="250,80 310,115 310,135 250,100" fill="#D3DFEC" />
+    <polygon points="190,165 250,200 250,218 190,183" fill="#6B7F94" />
+    <polygon points="310,165 250,200 250,218 310,183" fill="#8EA3B8" />
+    <polygon points="310,165 310,200 295,209 295,174" fill="#6B7F94" />
+
+    <!-- Bottom & Outer Metallic Grey Bevel Facets -->
+    <polygon points="150,242 150,287 165,278 165,233" fill="#8EA3B8" />
+    <polygon points="250,345 250,325 350,267 350,287" fill="#BAC8D6" />
+    <polygon points="250,320 190,285 190,265 250,300" fill="#D3DFEC" />
+    <polygon points="310,235 250,200 250,182 310,217" fill="#6B7F94" />
+    <polygon points="190,235 250,200 250,182 190,217" fill="#8EA3B8" />
+    <polygon points="190,235 190,200 205,191 205,226" fill="#6B7F94" />
+  </g>
+
+  <!-- Wordmark: SHARIF SON'S with Custom Inset-Apex 'A' -->
+  <g transform="translate(300, 445)" text-anchor="middle">
+    <text class="brand-title-white" font-size="52">
+      <tspan x="-260">SH</tspan>
+      <tspan dx="12">A</tspan>
+      <tspan dx="12">RIF</tspan>
+      <tspan dx="28">SON’S</tspan>
+    </text>
+    <polygon points="-120, -14 -126, -1 -114, -1" fill="#BAC8D6" />
+  </g>
+
+  <!-- Tagline: QUALITY | TRUST | COMMITMENT with Flanking Horizontal Rules -->
+  <g transform="translate(300, 485)">
+    <line x1="-270" y1="-5" x2="-195" y2="-5" stroke="#BAC8D6" stroke-width="1.5" />
+    <text class="brand-tagline-white" text-anchor="middle" y="0">
+      QUALITY &nbsp;|&nbsp; TRUST &nbsp;|&nbsp; COMMITMENT
+    </text>
+    <line x1="195" y1="-5" x2="270" y2="-5" stroke="#BAC8D6" stroke-width="1.5" />
+  </g>
+</svg>

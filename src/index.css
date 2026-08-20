@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --color-gold-50: #FCF9F2;
+  --color-gold-100: #F7F0DF;
+  --color-gold-200: #EBDDBB;
+  --color-gold-300: #DFC692;
+  --color-gold-400: #D3AF6B;
+  --color-gold-500: #C59345;
+  --color-gold-600: #A87633;
+  --color-gold-700: #845727;
+  --color-bronze-accent: #C5A880;
+  --color-bronze-dark: #9F8055;
+  --color-luxury-charcoal: #141414;
+  --color-luxury-dark: #1C1C1C;
+  --color-luxury-card: #242424;
+  --color-luxury-sand: #F5F1EA;
+  --color-luxury-cream: #FAF9F6;
+  --color-luxury-border: #E8E2D8;
+}
+
+@layer utilities {
+  .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+  .font-cormorant {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-sans-luxury {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  /* CSS-Based Subtle Parallax Backgrounds */
+  .parallax-fixed {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    will-change: transform;
+  }
+
+  .parallax-window {
+    position: relative;
+    overflow: hidden;
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  /* Fallback for devices where fixed background attachment is disabled */
+  @media (pointer: coarse) and (max-width: 768px) {
+    .parallax-fixed-touch {
+      background-attachment: scroll;
+      background-position: center;
+      background-size: cover;
+    }
+  }
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9CEBE;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A880;
+}
+
+/* Ken Burns Subtle Zoom Animation */
+@keyframes kenburns-subtle {
+  0% {
+    transform: scale(1.0);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1.0);
+  }
+}
+
+.animate-kenburns {
+  animation: kenburns-subtle 18s ease-in-out infinite alternate;
+}
+
+/* Premium Fade-In-Up Keyframes for Hero Sections */
+@keyframes fadeInUpSubtle {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUpSubtle 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.animate-fade-in-up-delay-1 {
+  animation: fadeInUpSubtle 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.animate-fade-in-up-delay-2 {
+  animation: fadeInUpSubtle 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.24s forwards;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.animate-fade-in-up-delay-3 {
+  animation: fadeInUpSubtle 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.36s forwards;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* Subtle Shimmer */
+@keyframes goldShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(90deg, #1C1C1C 0%, #C5A880 50%, #1C1C1C 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldShimmer 6s infinite ease-in-out;
+}
+
